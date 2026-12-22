@@ -1,4 +1,12 @@
+<div align="center">
+
 # Herramientas para Blender
+
+**Scripts de Python nacidos de proyectos reales**
+
+[Ejemplo de uso](#ejemplo-render-que-se-puede-retomar) · [Arte 3D](../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>
 
 Scripts de Python que salieron de los proyectos de este repositorio. Probados en Blender 5.3.
 
@@ -20,3 +28,11 @@ blender -b escena.blend -P render_reanudable.py -- carpeta 100 256 1 600 1 1
 ```
 
 Si se interrumpe, repite el mismo comando y sigue donde se quedó. Usa una tarjeta NVIDIA compatible con OptiX.
+
+---
+
+<div align="center">
+
+[Arte 3D](../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>

@@ -1,6 +1,23 @@
+<div align="center">
+
 # Perfumes
 
-Nueve perfumes modelados desde cero en Blender a partir de fotografías, cada uno con su frasco y su caja.
+**Nueve frascos y sus cajas, modelados desde cero**
+
+[Redes](#redes-sociales) · [Catálogo](#catálogo) · [Navidad](#navidad) · [Cómo se hicieron](#cómo-se-hicieron)
+
+</div>
+
+<p align="center"><img src="navidad.jpg" width="520" alt="Nueve perfumes sobre una repisa navideña frente a una ventana nevada"></p>
+
+| Ficha | |
+|---|---|
+| **Modelos** | 9 perfumes, cada uno con frasco y caja |
+| **Programa** | Blender |
+| **Render** | Cycles, 1024 samples, 2048×2560 |
+| **Uso** | Catálogo y redes sociales |
+
+Cada modelo parte de fotografías del producto.
 
 ## Redes sociales
 
@@ -28,9 +45,7 @@ La misma mesa, la misma luz de atardecer y la misma cámara, para que la colecci
 
 ## Navidad
 
-Los nueve juntos en una repisa, con una ventana nevada detrás.
-
-<img src="navidad.jpg" width="640" alt="Nueve perfumes sobre una repisa navideña frente a una ventana nevada">
+La imagen de la portada reúne los nueve en una repisa, con una ventana nevada detrás.
 
 ## Cómo se hicieron
 
@@ -42,3 +57,11 @@ Los nueve juntos en una repisa, con una ventana nevada detrás.
 ---
 
 Las marcas y los diseños pertenecen a sus dueños. Este trabajo es visualización de producto y no implica afiliación con ellos.
+
+---
+
+<div align="center">
+
+[Arte 3D](../../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>

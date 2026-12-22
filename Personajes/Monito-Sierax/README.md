@@ -1,4 +1,19 @@
+<div align="center">
+
 # Monito Sierax
+
+**Un personaje tierno, detallado y listo para animarse**
+
+[Gestos](#gestos) · [Cuerpo y ropa](#cuerpo-y-ropa) · [Pelo](#de-terciopelo-a-pelo-real)
+
+</div>
+
+| Ficha | |
+|---|---|
+| **Pelo** | 707 mil hebras, peinadas por zonas |
+| **Ropa** | Playera y pantalón con costuras, cuello y puños |
+| **Programa** | Blender y Python |
+| **Aparece en** | [Vintage Radio](../../Animacion/Vintage-Radio) |
 
 Personaje para los videos de Sierax Perfumes. Tenía que ser tierno, verse bien de cerca y moverse sin que la ropa ni el cuerpo se deformaran.
 
@@ -29,3 +44,11 @@ La primera versión simulaba terciopelo con el material. La final lleva **707 mi
 <img src="terciopelo-vs-cabello.jpg" width="640" alt="Comparación entre terciopelo y pelo real">
 
 El código del pelo está en [`cabello_sobre_malla.py`](../../Herramientas-Blender/cabello_sobre_malla.py), y el del personaje, en [Vintage Radio](../../Animacion/Vintage-Radio/codigo).
+
+---
+
+<div align="center">
+
+[Arte 3D](../../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>

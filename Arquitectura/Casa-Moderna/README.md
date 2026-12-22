@@ -1,8 +1,22 @@
+<div align="center">
+
 # Casa moderna
 
-Casa habitacional de dos plantas: modelo, distribución e iluminación de interiores y exteriores. Modelada en SketchUp, con 455 m² de superficie según su memoria.
+**Casa habitacional de dos plantas**
+
+[Time-lapse](#time-lapse) · [Interiores](#interiores) · [Terraza](#terraza) · [Distribución](#distribución)
+
+</div>
 
 ![Fachada de la casa](Vista.jpg)
+
+| Ficha | |
+|---|---|
+| **Superficie** | 455 m², según su memoria |
+| **Plantas** | 2 |
+| **Programas** | SketchUp y D5 Render |
+| **Proyecto** | Individual, segundo semestre |
+| **Fecha** | Marzo y abril de 2026 |
 
 ## Time-lapse
 
@@ -35,3 +49,11 @@ De día, con lluvia y de noche, dentro de la ciudad.
 ---
 
 Proyecto individual, segundo semestre de Fuentes Alternas de Energía, CBTis 52, marzo y abril de 2026.
+
+---
+
+<div align="center">
+
+[Arte 3D](../../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>
