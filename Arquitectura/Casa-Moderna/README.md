@@ -1,19 +1,29 @@
 # Casa moderna
 
-Visualización arquitectónica de una casa: interiores, terraza, fachada y planta.
+Casa habitacional de dos plantas: modelo, distribución e iluminación de interiores y exteriores. Modelada en SketchUp, con 455 m² de superficie según su memoria.
 
 ![Fachada de la casa](Vista.jpg)
 
-| Comedor | Habitación principal |
+## Interiores
+
+| Sala | Comedor |
 |:---:|:---:|
-| <img src="Comedor.jpg" width="380" alt="Comedor con mesa de madera"> | <img src="Habitaci%C3%B3n-Principal.jpg" width="380" alt="Habitación principal con luz cálida"> |
-| **Zona de descanso** | **Segunda habitación** |
-| <img src="Habitaci%C3%B3n-Principal-zonadedescanso.jpg" width="380" alt="Sillón de la habitación principal"> | <img src="Habitaci%C3%B3n2-Ventana.jpg" width="380" alt="Segunda habitación vista desde la ventana"> |
+| <img src="Sala.jpg" width="380" alt="Sala con sillones de madera y luz cálida"> | <img src="Comedor.jpg" width="380" alt="Comedor con mesa de madera"> |
+| **Habitación principal** | **Segunda habitación** |
+| <img src="Habitaci%C3%B3n-Principal.jpg" width="380" alt="Habitación principal con luz cálida"> | <img src="Habitacion-2.jpg" width="380" alt="Segunda habitación con lámparas de noche"> |
+| **Zona de descanso** | **Zona de trabajo** |
+| <img src="Habitaci%C3%B3n-Principal-zonadedescanso.jpg" width="380" alt="Sillón de la habitación principal"> | <img src="Zona-de-trabajo.jpg" width="380" alt="Escritorio junto a una ventana amplia"> |
 
 ## Terraza
 
-![Terraza de noche](Terraza333.jpg)
+![Terraza de noche con mesa y fogata](Terraza-fogata.jpg)
 
-## Planta
+## Distribución
 
-![Vista superior de la primera planta](Planos-Primer-Planta.jpg)
+| Planta baja | Planta alta |
+|:---:|:---:|
+| <img src="Planta-baja.jpg" width="380" alt="Vista superior de la planta baja con cochera"> | <img src="Planta-alta.jpg" width="380" alt="Vista superior de la planta alta"> |
+
+---
+
+Proyecto individual, segundo semestre de Fuentes Alternas de Energía, CBTis 52, marzo y abril de 2026.
