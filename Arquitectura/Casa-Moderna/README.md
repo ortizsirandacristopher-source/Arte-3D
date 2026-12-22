@@ -4,6 +4,14 @@ Casa habitacional de dos plantas: modelo, distribución e iluminación de interi
 
 ![Fachada de la casa](Vista.jpg)
 
+## Time-lapse
+
+De día, con lluvia y de noche, dentro de la ciudad.
+
+<a href="timelapse-casa.mp4"><img src="timelapse-casa.webp" width="300" alt="Time-lapse de la casa del día a la noche"></a>
+
+[Ver el video completo (39 s)](timelapse-casa.mp4)
+
 ## Interiores
 
 | Sala | Comedor |
